@@ -8,6 +8,8 @@ The master copy of how Sasha's projects write: Funk Format, Rawkus City and Sash
 
 If a copy and this file disagree, this file wins.
 
+Approved by Sasha, 16 December 2026.
+
 ## Settled
 - "All ages, all levels, all abilities." Normal case, no block capitals. (Sasha, 11 December 2026)
 - Names. Students, classes, bookings and marketing: "Funk Format". Insurance, contracts, booking agreements, T&Cs, privacy policy, invoices and other legal or official documents: "Soul Rawkus CIC trading as Funk Format" (short form "Soul Rawkus CIC t/a Funk Format" is fine). Always a CIC, never a charity. (Sasha, 12 December 2026)
